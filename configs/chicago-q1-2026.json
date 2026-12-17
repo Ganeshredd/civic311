@@ -1,0 +1,30 @@
+{
+  "release_id": "chicago-potholes-2026-q1",
+  "city": "Chicago",
+  "scope": "Pothole in Street Complaint, opened Jan–Mar 2026",
+  "source": "Chicago 311 City Services, FOIA F159168-111926, released November 25, 2026",
+  "timezone_note": "Local timestamps as released; timezone not explicitly supplied. Minute precision; intervals are recorded elapsed wall-clock minutes.",
+  "header_row": 1,
+  "datetime_format": "%m/%d/%Y, %I:%M %p",
+  "columns": {
+    "request_id": "Service Request Number",
+    "request_status": "Service Request Status",
+    "order_id": "Work Order Number",
+    "order_status": "Work Order Status",
+    "opened": "Date/Time Opened",
+    "closed": "Date/Time Closed",
+    "duplicate": "Is Duplicate"
+  },
+  "request_status_map": {"Completed": "completed", "Open": "open", "Canceled": "canceled"},
+  "order_status_map": {"Open": "active", "In Progress": "active", "Blocked": "active", "Closed": "closed", "Canceled": "canceled"},
+  "duplicate_map": {"true": true, "false": false},
+  "source_constraints": {
+    "Department": "CDOT - Department of Transportation",
+    "Service Request: Type Name": "Pothole in Street Complaint"
+  },
+  "expected_sha256": {
+    "70af9c202b8619d3eab10af667702aa37cf3ca121b315a288df4b6f3d0a7b030": "2026-01",
+    "ce25eb35b43c456f803f381b889451e8f8fa9a2b73fab22e076310b87b33d64c": "2026-02",
+    "14997d0a390b978c94295c2f128d72b62788865847d083e8691f0adbc4517b0f": "2026-03"
+  }
+}

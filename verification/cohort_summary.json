@@ -1,0 +1,97 @@
+{
+  "seed": "Civic311-Q1-2026-protocol-2026-12-17-v1",
+  "sample_budget": 60,
+  "counts": {
+    "discovery_active_order_candidates": 36,
+    "two_order_nonduplicate_comparison_census": 60,
+    "other_linked_unflagged_pool": 18857,
+    "additional_stratified_sample": 60,
+    "stage1_total": 96,
+    "stage1_and_2_total": 156,
+    "no_linked_order_completed_excluded_from_status_detector_evaluation": 1217,
+    "candidate_order_count": {
+      "1": 1,
+      "2": 35
+    }
+  },
+  "strata": [
+    {
+      "month": "2026-01",
+      "order_band": "one",
+      "duplicate_band": "duplicate",
+      "population": 1062,
+      "sample": 3,
+      "design_weight": 354.0
+    },
+    {
+      "month": "2026-01",
+      "order_band": "one",
+      "duplicate_band": "nonduplicate",
+      "population": 4134,
+      "sample": 13,
+      "design_weight": 318.0
+    },
+    {
+      "month": "2026-01",
+      "order_band": "three_plus",
+      "duplicate_band": "nonduplicate",
+      "population": 17,
+      "sample": 1,
+      "design_weight": 17.0
+    },
+    {
+      "month": "2026-02",
+      "order_band": "one",
+      "duplicate_band": "duplicate",
+      "population": 853,
+      "sample": 2,
+      "design_weight": 426.5
+    },
+    {
+      "month": "2026-02",
+      "order_band": "one",
+      "duplicate_band": "nonduplicate",
+      "population": 4726,
+      "sample": 14,
+      "design_weight": 337.57142857142856
+    },
+    {
+      "month": "2026-02",
+      "order_band": "three_plus",
+      "duplicate_band": "nonduplicate",
+      "population": 23,
+      "sample": 1,
+      "design_weight": 23.0
+    },
+    {
+      "month": "2026-03",
+      "order_band": "one",
+      "duplicate_band": "duplicate",
+      "population": 2210,
+      "sample": 7,
+      "design_weight": 315.7142857142857
+    },
+    {
+      "month": "2026-03",
+      "order_band": "one",
+      "duplicate_band": "nonduplicate",
+      "population": 5795,
+      "sample": 18,
+      "design_weight": 321.94444444444446
+    },
+    {
+      "month": "2026-03",
+      "order_band": "three_plus",
+      "duplicate_band": "nonduplicate",
+      "population": 37,
+      "sample": 1,
+      "design_weight": 37.0
+    }
+  ],
+  "notes": [
+    "Candidates and comparisons are not validated outcome labels.",
+    "Chicago is discovery; this protocol is not a historical preregistration.",
+    "Stage 2 weights apply only to the other linked unflagged pool. The two-order comparison is a census and has weight 1.",
+    "Missing evidence must be reported as indeterminate; no available case may be silently dropped."
+  ]
+}

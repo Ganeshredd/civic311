@@ -1,0 +1,31 @@
+[
+  {
+    "jurisdiction": "Example municipality",
+    "service_type": "potholes",
+    "policy_id": "MUNI-v1",
+    "policy_ref": "synthetic:policy",
+    "rule": "all_linked_orders_terminal",
+    "approved_for_review": true,
+    "terminal_statuses": [
+      "closed",
+      "canceled"
+    ],
+    "nonterminal_statuses": [
+      "active"
+    ]
+  },
+  {
+    "jurisdiction": "Example state agency",
+    "service_type": "road maintenance",
+    "policy_id": "STATE-v2",
+    "policy_ref": "synthetic:state-policy",
+    "rule": "all_linked_orders_terminal",
+    "approved_for_review": true,
+    "terminal_statuses": [
+      "done"
+    ],
+    "nonterminal_statuses": [
+      "assigned"
+    ]
+  }
+]

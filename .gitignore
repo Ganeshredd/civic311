@@ -12,3 +12,11 @@ inputs/
 evidence/
 *-local.json
 local-dashboard.html
+
+# Case-level evidence and queues must remain private; only reviewed examples/aggregates are tracked.
+local_review_queue.json
+verification/*.json
+!verification/example_cases.json
+!verification/example_policies.json
+!verification/example_review_queue.json
+!verification/cohort_summary.json

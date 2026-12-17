@@ -1,0 +1,142 @@
+[
+  {
+    "policy_applicable": true,
+    "policy_ref": "synthetic:policy",
+    "complete_history_and_linkage": true,
+    "timestamps_comparable": true,
+    "closure_ref": "synthetic:closure",
+    "closed_at": "2026-01-01T12:00:00+00:00",
+    "terminal_statuses": [
+      "closed",
+      "canceled"
+    ],
+    "nonterminal_statuses": [
+      "active"
+    ],
+    "exception": "not_applicable",
+    "exception_ref": "synthetic:exception-check",
+    "orders": [
+      {
+        "order_id": "synthetic:A",
+        "linked_at": "2026-01-01T11:00:00+00:00",
+        "link_ref": "synthetic:link",
+        "events": [
+          {
+            "at": "2026-01-01T11:30:00+00:00",
+            "status": "active",
+            "ref": "synthetic:event"
+          }
+        ]
+      }
+    ],
+    "jurisdiction": "Example municipality",
+    "service_type": "potholes",
+    "request_id": "DEMO-001",
+    "policy_id": "MUNI-v1"
+  },
+  {
+    "policy_applicable": true,
+    "policy_ref": "synthetic:policy",
+    "complete_history_and_linkage": false,
+    "timestamps_comparable": true,
+    "closure_ref": "synthetic:closure",
+    "closed_at": "2026-01-01T12:00:00+00:00",
+    "terminal_statuses": [
+      "closed",
+      "canceled"
+    ],
+    "nonterminal_statuses": [
+      "active"
+    ],
+    "exception": "not_applicable",
+    "exception_ref": "synthetic:exception-check",
+    "orders": [
+      {
+        "order_id": "synthetic:A",
+        "linked_at": "2026-01-01T11:00:00+00:00",
+        "link_ref": "synthetic:link",
+        "events": [
+          {
+            "at": "2026-01-01T11:30:00+00:00",
+            "status": "active",
+            "ref": "synthetic:event"
+          }
+        ]
+      }
+    ],
+    "jurisdiction": "Example municipality",
+    "service_type": "potholes",
+    "request_id": "DEMO-002",
+    "policy_id": "MUNI-v1"
+  },
+  {
+    "policy_applicable": true,
+    "policy_ref": "synthetic:policy",
+    "complete_history_and_linkage": true,
+    "timestamps_comparable": true,
+    "closure_ref": "synthetic:closure",
+    "closed_at": "2026-01-01T12:00:00+00:00",
+    "terminal_statuses": [
+      "closed",
+      "canceled"
+    ],
+    "nonterminal_statuses": [
+      "active"
+    ],
+    "exception": "applicable",
+    "exception_ref": "synthetic:exception-check",
+    "orders": [
+      {
+        "order_id": "synthetic:A",
+        "linked_at": "2026-01-01T11:00:00+00:00",
+        "link_ref": "synthetic:link",
+        "events": [
+          {
+            "at": "2026-01-01T11:30:00+00:00",
+            "status": "active",
+            "ref": "synthetic:event"
+          }
+        ]
+      }
+    ],
+    "jurisdiction": "Example municipality",
+    "service_type": "potholes",
+    "request_id": "DEMO-003",
+    "policy_id": "MUNI-v1"
+  },
+  {
+    "policy_applicable": true,
+    "policy_ref": "synthetic:policy",
+    "complete_history_and_linkage": true,
+    "timestamps_comparable": true,
+    "closure_ref": "synthetic:closure",
+    "closed_at": "2026-01-01T12:00:00+00:00",
+    "terminal_statuses": [
+      "closed",
+      "canceled"
+    ],
+    "nonterminal_statuses": [
+      "active"
+    ],
+    "exception": "not_applicable",
+    "exception_ref": "synthetic:exception-check",
+    "orders": [
+      {
+        "order_id": "synthetic:A",
+        "linked_at": "2026-01-01T11:00:00+00:00",
+        "link_ref": "synthetic:link",
+        "events": [
+          {
+            "at": "2026-01-01T11:30:00+00:00",
+            "status": "done",
+            "ref": "synthetic:event"
+          }
+        ]
+      }
+    ],
+    "jurisdiction": "Example state agency",
+    "service_type": "road maintenance",
+    "request_id": "DEMO-004",
+    "policy_id": "STATE-v2"
+  }
+]

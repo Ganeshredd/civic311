@@ -1,0 +1,72 @@
+{
+  "scope": "Single documented closure rule. Not proof of repair or wrongdoing.",
+  "count": 4,
+  "outcomes": {
+    "rule_inconsistent": 1,
+    "indeterminate": 1,
+    "rule_consistent": 2
+  },
+  "private_review_queue": [
+    {
+      "jurisdiction": "Example municipality",
+      "service_type": "potholes",
+      "request_id": "DEMO-001",
+      "policy_id": "MUNI-v1",
+      "outcome": "rule_inconsistent",
+      "reason": "Applicable order nonterminal at closure; exception excluded",
+      "evidence_refs": [
+        "synthetic:closure",
+        "synthetic:event",
+        "synthetic:exception-check",
+        "synthetic:link",
+        "synthetic:policy"
+      ],
+      "queue": "supervisor_review",
+      "recommended_action": "Review linked order and closure rationale; correct records or reopen only if authorized."
+    },
+    {
+      "jurisdiction": "Example municipality",
+      "service_type": "potholes",
+      "request_id": "DEMO-002",
+      "policy_id": "MUNI-v1",
+      "outcome": "indeterminate",
+      "reason": "Event history or historical linkage is incomplete",
+      "evidence_refs": [],
+      "queue": "evidence_reconciliation",
+      "recommended_action": "Obtain missing evidence, confirm local disposition policy or reconcile event/linkage history; reassess."
+    },
+    {
+      "jurisdiction": "Example municipality",
+      "service_type": "potholes",
+      "request_id": "DEMO-003",
+      "policy_id": "MUNI-v1",
+      "outcome": "rule_consistent",
+      "reason": "Documented exception permits closure",
+      "evidence_refs": [
+        "synthetic:closure",
+        "synthetic:event",
+        "synthetic:exception-check",
+        "synthetic:link",
+        "synthetic:policy"
+      ],
+      "queue": "no_rule_exception_detected",
+      "recommended_action": "Retain evidence and continue routine review; do not infer physical completion."
+    },
+    {
+      "jurisdiction": "Example state agency",
+      "service_type": "road maintenance",
+      "request_id": "DEMO-004",
+      "policy_id": "STATE-v2",
+      "outcome": "rule_consistent",
+      "reason": "All applicable orders terminal before recorded closure",
+      "evidence_refs": [
+        "synthetic:closure",
+        "synthetic:event",
+        "synthetic:link",
+        "synthetic:state-policy"
+      ],
+      "queue": "no_rule_exception_detected",
+      "recommended_action": "Retain evidence and continue routine review; do not infer physical completion."
+    }
+  ]
+}

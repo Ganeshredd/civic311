@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "engine_version": "0.3.0",
+  "release_id": "chicago-potholes-2026-q1",
+  "city": "Chicago",
+  "scope": "Pothole in Street Complaint, opened Jan\u2013Mar 2026",
+  "source": "Chicago 311 City Services, FOIA F159168-111926, released November 25, 2026",
+  "timezone_note": "Local timestamps as released; timezone not explicitly supplied. Minute precision; intervals are recorded elapsed wall-clock minutes.",
+  "manifest": [
+    {
+      "sha256": "70af9c202b8619d3eab10af667702aa37cf3ca121b315a288df4b6f3d0a7b030",
+      "source_rows": 5777,
+      "creation_months": [
+        "2026-01"
+      ]
+    },
+    {
+      "sha256": "ce25eb35b43c456f803f381b889451e8f8fa9a2b73fab22e076310b87b33d64c",
+      "source_rows": 6045,
+      "creation_months": [
+        "2026-02"
+      ]
+    },
+    {
+      "sha256": "14997d0a390b978c94295c2f128d72b62788865847d083e8691f0adbc4517b0f",
+      "source_rows": 8840,
+      "creation_months": [
+        "2026-03"
+      ]
+    }
+  ],
+  "overall": {
+    "source_rows": 20662,
+    "requests": 20291,
+    "completed": 20170,
+    "open": 120,
+    "canceled": 1,
+    "active_order_candidates": 36,
+    "active_without_closed_order": 1,
+    "no_order_id": 1217,
+    "duplicates": 5342,
+    "duplicate_parent_gap": 5342,
+    "parent_column_available": false,
+    "review_union": 5378,
+    "timing": {
+      "mixed": {
+        "requests": 35,
+        "min_minutes": 0.0,
+        "median_minutes": 1.0,
+        "max_minutes": 3.0,
+        "within_3_minutes": 35
+      },
+      "other": {
+        "requests": 60,
+        "min_minutes": 21.0,
+        "median_minutes": 11278.0,
+        "max_minutes": 280985.0,
+        "within_3_minutes": 0
+      },
+      "other_active_two_order_requests": 0
+    }
+  },
+  "months": [
+    {
+      "month": "2026-01",
+      "source_rows": 5777,
+      "requests": 5681,
+      "completed": 5654,
+      "open": 27,
+      "canceled": 0,
+      "active_order_candidates": 8,
+      "active_without_closed_order": 1,
+      "no_order_id": 419,
+      "duplicates": 1481,
+      "duplicate_parent_gap": 1481,
+      "parent_column_available": false,
+      "review_union": 1489,
+      "timing": {
+        "mixed": {
+          "requests": 7,
+          "min_minutes": 1.0,
+          "median_minutes": 1.0,
+          "max_minutes": 2.0,
+          "within_3_minutes": 7
+        },
+        "other": {
+          "requests": 14,
+          "min_minutes": 64.0,
+          "median_minutes": 11004.5,
+          "max_minutes": 78818.0,
+          "within_3_minutes": 0
+        },
+        "other_active_two_order_requests": 0
+      }
+    },
+    {
+      "month": "2026-02",
+      "source_rows": 6045,
+      "requests": 5926,
+      "completed": 5901,
+      "open": 25,
+      "canceled": 0,
+      "active_order_candidates": 12,
+      "active_without_closed_order": 0,
+      "no_order_id": 266,
+      "duplicates": 1119,
+      "duplicate_parent_gap": 1119,
+      "parent_column_available": false,
+      "review_union": 1131,
+      "timing": {
+        "mixed": {
+          "requests": 12,
+          "min_minutes": 0.0,
+          "median_minutes": 1.0,
+          "max_minutes": 2.0,
+          "within_3_minutes": 12
+        },
+        "other": {
+          "requests": 21,
+          "min_minutes": 2266.0,
+          "median_minutes": 11265.0,
+          "max_minutes": 157707.0,
+          "within_3_minutes": 0
+        },
+        "other_active_two_order_requests": 0
+      }
+    },
+    {
+      "month": "2026-03",
+      "source_rows": 8840,
+      "requests": 8684,
+      "completed": 8615,
+      "open": 68,
+      "canceled": 1,
+      "active_order_candidates": 16,
+      "active_without_closed_order": 0,
+      "no_order_id": 532,
+      "duplicates": 2742,
+      "duplicate_parent_gap": 2742,
+      "parent_column_available": false,
+      "review_union": 2758,
+      "timing": {
+        "mixed": {
+          "requests": 16,
+          "min_minutes": 0.0,
+          "median_minutes": 1.0,
+          "max_minutes": 3.0,
+          "within_3_minutes": 16
+        },
+        "other": {
+          "requests": 25,
+          "min_minutes": 21.0,
+          "median_minutes": 15614.0,
+          "max_minutes": 280985.0,
+          "within_3_minutes": 0
+        },
+        "other_active_two_order_requests": 0
+      }
+    }
+  ],
+  "unique_work_orders": 19436,
+  "quality": {
+    "repeated_request_order_pairs": 4
+  },
+  "limitations": [
+    "Snapshot review candidates are not verified erroneous closures or unrepaired complaints.",
+    "Status labels and event histories have city-specific semantics; do not compare raw city rates without comparable scope and policy.",
+    "Elapsed request time is administrative, not observed repair time.",
+    "Three-minute timing threshold is exploratory; not a validated detector.",
+    "Missing parent evidence does not establish missing underlying linkage."
+  ]
+}

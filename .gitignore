@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+# All source evidence stays outside this repository.
+*.xlsx
+*.xls
+*.csv
+*.zip
+private/
+inputs/
+evidence/
+*-local.json
+local-dashboard.html

@@ -15,6 +15,8 @@ Civic311's mission remains improving integrity, transparency and accountability 
 
 [Research design and validation plan](verification/Civic311_Research_Solution.md) · [Runnable prototype](verification/README.md) · [Synthetic review-queue example](verification/example_review_queue.json)
 
+[Standards alignment and research gates](research/standards-alignment.md) — reference-based quality and security guidance; no compliance claim.
+
 ```bash
 cd verification
 python -m unittest discover -v
